@@ -45,7 +45,6 @@ let loadSong = (index) => {
     cover.src = song.cover
     cover.alt = song.title + 'cover'
     audio.src = song.src
-
 }
 
 let playSong = () => {
